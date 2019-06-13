@@ -20,7 +20,7 @@ When you create a map, add key to the "type" option. It is good way, if you has 
 <?= \elektromann\openlayers\Map::widget([
     'center' => "London",
     'type' => [
-        elektromann\openlayers\Map::TYPE_BINGMAP,
+        elektromann\openlayers\Map::TYPE_BINGMAPS,
         'apiKey' => 'Your api key here',
     ],
 ]); ?>
@@ -52,7 +52,7 @@ By default the widget shows Bing Maps "Aerial with labels" type.
 <?= \elektromann\openlayers\Map::widget([
     'center' => "London",
     'type' => [
-        elektromann\openlayers\Map::TYPE_BINGMAP,
+        elektromann\openlayers\Map::TYPE_BINGMAPS,
         'apiKey' => 'Your api key here',
     ],
 ]); ?>
@@ -63,7 +63,7 @@ or
 ```php
 <?= \elektromann\openlayers\Map::widget([
     'center' => "London",
-    'type' => elektromann\openlayers\Map::TYPE_BINGMAP,
+    'type' => elektromann\openlayers\Map::TYPE_BINGMAPS,
 ]); ?>
 ```
 
@@ -85,7 +85,7 @@ Example ordnanceSurvey map type:
 <?= \elektromann\openlayers\Map::widget([
     'center' => "London",
     'type' => [
-        elektromann\openlayers\Map::TYPE_BINGMAP,
+        elektromann\openlayers\Map::TYPE_BINGMAPS,
         'mapType' => "ordnanceSurvey",
     ],
 ]); ?>
