@@ -56,8 +56,8 @@ It shows when the cursor is on the market.
     'center' => "London",
     'markers' => [
         [
-            'center' => [-0.1476482, 51.5186017],
-            'title' => "London, Harley Place",
+            'center' => "London, Clareville Street",
+            'title' => "This is the Clareville Street",
         ],
     ],
 ]); ?>
@@ -74,8 +74,10 @@ It shows by one click on the marker.
     'center' => "London",
     'markers' => [
         [
-            'center' => [-0.1476482, 51.5186017],
-            'description' => "London, Harley Place",
+            'center' => "Lambeth, London SE1 7PB",
+            'description' =>
+                "This is the London Eye<br>About it you can visit the "
+                . "<a href='https://en.wikipedia.org/wiki/London_Eye'>Wikipedia</a>",
         ],
     ],
 ]); ?>
