@@ -10,6 +10,7 @@ Welcome to the yii2-openlayers-maps wiki!
     * [Bing Maps](https://github.com/Elektromann/yii2-openlayers-maps/wiki/Bing-Maps)
 * [Geocoding](https://github.com/Elektromann/yii2-openlayers-maps/wiki/Geocoding)
 * [Markers](https://github.com/Elektromann/yii2-openlayers-maps/wiki/Markers)
+    * [Marker Icon](https://github.com/Elektromann/yii2-openlayers-maps/wiki/Marker-Icon)
 * [Other options](https://github.com/Elektromann/yii2-openlayers-maps/wiki/Other-options)
 
 ## Description
