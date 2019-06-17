@@ -7,7 +7,7 @@ You can use your own marker icon. I downloaded free icons from [icons8.com](http
     'center' => "London",
     'markers' => [
         [
-            'icon' => \yii\helpers\Url::to("@web/image/marker.png"),
+            'icon' => \yii\helpers\Url::to("@web/images/marker.png"),
         ],
     ],
 ]); ?>
@@ -28,7 +28,7 @@ You can choose from 5 positions:
     'center' => "London",
     'markers' => [
         [
-            'icon' => \yii\helpers\Url::to("@web/image/marker-bottom.png"),
+            'icon' => \yii\helpers\Url::to("@web/images/marker-bottom.png"),
             'iconPosition' => "bottom",
         ],
     ],
@@ -46,7 +46,7 @@ By default icon size is 20px * 20px. The first string is the width, second is th
     'center' => "London",
     'markers' => [
         [
-            'icon' => \yii\helpers\Url::to("@web/image/marker.png"),
+            'icon' => \yii\helpers\Url::to("@web/images/marker.png"),
             'iconSize' => ["40px", "40px"],
         ],
     ],
