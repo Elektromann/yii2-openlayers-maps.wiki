@@ -1,5 +1,7 @@
 You can use your own marker icon. I downloaded free icons from [icons8.com](https://icons8.com/)
 
+![Marker icons](https://github.com/Elektromann/informations-for-projects/blob/master/yii2-openlayers-maps/marker-icons.png)
+
 # Set icon
 
 ```php
@@ -40,6 +42,8 @@ If you use icon position, by automatically change description position to.
 # Icon size
 
 By default icon size is 20px * 20px. The first string is the width, second is the height.
+
+![Icon size](https://github.com/Elektromann/informations-for-projects/blob/master/yii2-openlayers-maps/marker-icon-size.png)
 
 ```php
 <?= \elektromann\openlayers\Map::widget([
