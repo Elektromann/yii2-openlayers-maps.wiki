@@ -2,6 +2,8 @@
 
 Map type is a style. It means, the map can shows only roads or shows trees and buildings. By default you use simple map but you can choose an other.
 
+![Map types](https://github.com/Elektromann/informations-for-projects/blob/master/yii2-openlayers-maps/map-types.png)
+
 # Set map type
 
 If you want set map type, add 'type' to the array:
