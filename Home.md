@@ -15,7 +15,7 @@ Welcome to the yii2-openlayers-maps wiki!
 
 ## Description
 
-The OpenLayers is a free map. You don't need to buy API key to use this.
+The OpenLayers is a free map. You don't need to buy API key to use it.
 
 [OpenLayers home page](https://openlayers.org/)
 
@@ -27,6 +27,6 @@ Sadly this search engine allowed 1 request per second so if you want use many ad
 
 [Nominatim search engine](https://nominatim.openstreetmap.org/)
 
-This widget can use Bing Maps too. If you want to use it, you need Bing Map api key. For more information choose Bing Maps in the wiki.
+This widget can use Bing Maps too. If you want to use it, you need Bing Map api key. For more information choose [Bing Maps in the wiki](https://github.com/Elektromann/yii2-openlayers-maps/wiki/Bing-Maps).
 
 [Bing Maps home page](https://www.bingmapsportal.com/)
